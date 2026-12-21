@@ -70,7 +70,7 @@
     "priority": 850
   },
   {
-    "proxy": "158.101.175.124:5566",
+    "proxy": "37.187.109.70:10111",
     "ok": true,
     "tier": "bale-tunnel",
     "country": "?",
